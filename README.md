@@ -1,6 +1,6 @@
 # Arsenic Monitoring System
 
-A scientific framework for adaptive environmental sensing using deep learning. This repository contains the implementation of the **RACER** (Recurrent Attention Convolutional Estimation for Reconstruction) model and the **ACESP** (Adaptive Curvature Estimation Sensor Placement) strategy to efficiently map arsenic contamination with minimal sensor deployment.
+A framework for adaptive environmental sensing using deep learning. This repository contains the implementation of the **RACER** (Recurrent Attention Convolutional Estimation for Reconstruction) model and the **ACESP** (Adaptive Curvature Estimation Sensor Placement) strategy to efficiently map arsenic contamination with minimal sensor deployment.
 
 ## Key Concepts
 
